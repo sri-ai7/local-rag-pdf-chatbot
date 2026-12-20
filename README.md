@@ -121,4 +121,5 @@ The objective of this project is to develop a locally running intelligent docume
 
 ## Author
 
-Developed as an internship project.
+srija dangeti
+
