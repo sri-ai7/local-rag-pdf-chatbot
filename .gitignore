@@ -1,0 +1,26 @@
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Uploaded PDF files
+data/
+*.pdf
+
+# ChromaDB vector database
+vectorstore/
+
+# Temporary files
+*.tmp
+*.log
+
+# Environment variables and secrets
+.env
+
+# Backup files
+app_backup.py
