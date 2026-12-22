@@ -123,3 +123,19 @@ The objective of this project is to develop a locally running intelligent docume
 
 srija dangeti
 
+## Requirements
+
+- Python 3.12
+- Ollama
+- Llama 3
+- nomic-embed-text
+
+
+## powershell
+py -3.12 -m venv .venv312
+.\.venv312\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+
+
+## running command
+python -m streamlit run app.py

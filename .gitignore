@@ -24,3 +24,5 @@ vectorstore/
 
 # Backup files
 app_backup.py
+
+.venv312/
